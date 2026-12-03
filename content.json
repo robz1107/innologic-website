@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Innologic | Business software that follows your whole day",
-    "description": "Innologic builds business software: ERP for trading, retail and distribution, a point of sale for shops and for restaurants and cafés, software for property developers and property managers, and analytics dashboards. Set up and supported by the people who build it."
+    "title": "Innologic Indonesia | Business software that follows your whole day",
+    "description": "Innologic Indonesia builds business software: ERP for trading, retail and distribution, a point of sale for shops and for restaurants and cafés, software for property developers and property managers, and analytics dashboards. Set up and supported by the people who build it."
   },
   "topbar": {
     "cta": "Talk to us"
@@ -12,7 +12,7 @@
   },
   "hero": {
     "kicker": "Business software, set up for you",
-    "text": "Innologic builds software for companies that sell, serve and build: ERP for trading and distribution, a point of sale for shops and for restaurants, software for property developers and managers, and analytics dashboards that show what sells and what earns. Everything stays connected, so you stop retyping and start trusting your numbers.",
+    "text": "Innologic Indonesia builds software for companies that sell, serve and build: ERP for trading and distribution, a point of sale for shops and for restaurants, software for property developers and managers, and analytics dashboards that show what sells and what earns. Everything stays connected, so you stop retyping and start trusting your numbers.",
     "whatsapp": "Message us on WhatsApp",
     "seeMore": "See what it does",
     "fine": "The first conversation is free, and we will tell you honestly if it is not the right fit.",
@@ -575,6 +575,6 @@
   },
   "footer": {
     "tagline": "ERP software, setup, training and support.",
-    "rights": "Innologic. All rights reserved."
+    "rights": "Innologic Indonesia. All rights reserved."
   }
 }
