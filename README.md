@@ -1,6 +1,6 @@
-# Innologic website
+# Innologic Indonesia website
 
-The public website for **Innologic**: ERP software, setup, training and support for trading, retail and distribution companies.
+The public website for **Innologic Indonesia**: ERP software, setup, training and support for trading, retail and distribution companies.
 
 - `index.html` is the whole site (no build step, no external scripts or fonts).
 - `images/` holds the screenshots. They come from a demo company with sample data.
