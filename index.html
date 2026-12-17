@@ -59,8 +59,8 @@ body.menu-open { overflow: hidden; }
 .drawer-close { position: absolute; top: 14px; right: 18px; width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--ink); background: transparent; color: var(--ink); font-size: 1.6rem; line-height: 1; cursor: pointer; display: grid; place-items: center; padding: 0; }
 @media (max-width: 420px) { .actions .btn-small { padding: 10px 14px; font-size: .9rem; } }
 @media (prefers-reduced-motion: reduce) { .drawer, .drawer.open, .burger span { transition: none; } }
-.brand { display: flex; align-items: center; gap: 10px; font-family: var(--serif); font-weight: 700; font-size: 1.5rem; color: var(--ink); text-decoration: none; }
-.brand i { width: 30px; height: 30px; border-radius: 50%; background: var(--green); position: relative; display: block; }
+.brand { display: flex; align-items: center; gap: 10px; font-family: var(--serif); font-weight: 700; font-size: 1.5rem; line-height: 1.15; color: var(--ink); text-decoration: none; }
+.brand i { flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--green); position: relative; display: block; }
 .brand i::after { content: ""; position: absolute; inset: 5px; border-radius: 50%; border: 2px solid var(--orange); }
 .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 24px; border-radius: 999px; border: 2px solid transparent; font: 700 1rem var(--sans); text-decoration: none; cursor: pointer; }
 .btn svg { width: 20px; height: 20px; flex: none; }
@@ -316,14 +316,16 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 .lang button { border: 0; background: transparent; padding: 7px 12px; font: 700 .82rem var(--sans, inherit); letter-spacing: .04em; color: var(--muted); cursor: pointer; }
 .lang button[aria-pressed="true"] { background: var(--green); color: var(--green-ink); }
 .lang button:focus-visible { outline: 2px solid var(--orange); outline-offset: -2px; }
-.drawer .lang { align-self: flex-start; }
+.drawer .lang { align-self: flex-start; flex: none; }
 @media (max-width: 480px) {
-  .top .brand { font-size: 1.1rem; gap: 6px; margin-right: 8px; } .top .brand i { width: 24px; height: 24px; } .top .brand i::after { inset: 4px; }
-  .top .actions { gap: 7px; }
-  .lang button { padding: 6px 8px; font-size: .72rem; }
-  .actions .btn-small { padding: 8px 11px; font-size: .8rem; white-space: nowrap; }
+  .top .brand { font-size: .95rem; gap: 6px; margin-right: 4px; } .top .brand i { width: 24px; height: 24px; } .top .brand i::after { inset: 4px; }
+  .top .actions { gap: 5px; }
+  .lang button { padding: 6px 5px; font-size: .72rem; }
+  .actions .btn-small { padding: 8px 10px; font-size: .76rem; white-space: nowrap; }
   .burger { width: 40px; height: 40px; }
 }
+/* very narrow phones: the language switch is also in the menu */
+@media (max-width: 355px) { .top .lang { display: none; } }
 
 
 /* pages: each product has its own view, chosen by the address (#/erp, #/pos-retail ...) */
