@@ -156,7 +156,7 @@
     "flowSub": "One order, five steps, nothing typed twice.",
     "featuresHeading": "What the restaurant POS covers",
     "featuresSub": "Everything the floor needs, with the back office behind it.",
-    "note": "Not included today: ordering from your own website or app, and automatic import of delivery-app orders (GoFood, GrabFood, ShopeeFood), which the cashier enters by hand. If you need them, tell us. Receipts, service charge and VAT should be checked with your tax advisor.",
+    "note": "Not included today: ordering from your own website or app, and automatic import of delivery-app orders (GoFood, GrabFood, ShopeeFood), which the cashier enters by hand. If you need them, tell us. Receipts, service charge and restaurant tax should be checked with your tax advisor.",
     "flow": [
       {
         "title": "Open the table",
@@ -197,8 +197,8 @@
         "text": "Several payment methods on one bill, opening and closing of shifts, a cash drawer, and refunds approved by the manager."
       },
       {
-        "title": "Service charge and VAT",
-        "text": "Service charge, packing or delivery fees by type of bill (dine-in, takeaway, delivery), with VAT worked out on top. You set the percentages."
+        "title": "Service charge and restaurant tax",
+        "text": "Service charge, packing or delivery fees by type of bill (dine-in, takeaway, delivery), with restaurant tax (PB1) worked out on top. You set the percentages."
       },
       {
         "title": "Promotions and packages",
@@ -537,8 +537,8 @@
         "a": "It runs in a browser on a PC, laptop or tablet. Kitchen, bar and receipt tickets can print on 58 mm or 80 mm thermal printers over your network (for example Epson TM-T82 or TM-T88, Xprinter, Sunmi), on a USB printer shared from the server PC, or through the normal browser print dialog. We test your printers during setup, and the receipt printer can open the cash drawer."
       },
       {
-        "q": "Can it add service charge and VAT to the bill?",
-        "a": "Yes. You can set service charge, packing or delivery fees by type of bill, and the VAT percentage (11% by default). Paid bills keep the percentages they were paid with. Please confirm the right rates with your tax advisor."
+        "q": "Can it add service charge and restaurant tax to the bill?",
+        "a": "Yes. You can set service charge, packing or delivery fees by type of bill, and the restaurant tax (PB1) percentage. Paid bills keep the percentages they were paid with. Please confirm the right rates with your tax advisor."
       },
       {
         "q": "Do we need cloud hosting or constant internet?",
