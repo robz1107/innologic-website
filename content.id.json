@@ -554,7 +554,7 @@
       },
       {
         "q": "Apakah data kami aman?",
-        "a": "Pengguna hanya melihat apa yang diizinkan perannya, perubahan dicatat dalam log aktivitas, dan login dua faktor tersedia. Kami mengatur pencadangan rutin dan menyarankan salinan di drive kedua atau penyimpanan cloud."
+        "a": "Pengguna hanya melihat apa yang diizinkan perannya, perubahan dicatat dalam log aktivitas, dan login dua faktor tersedia di POS dan ERP. Kami mengatur pencadangan rutin dan menyarankan salinan di drive kedua atau penyimpanan cloud."
       },
       {
         "q": "Apakah hasil pajaknya siap dilaporkan?",

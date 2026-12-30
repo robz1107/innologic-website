@@ -554,7 +554,7 @@
       },
       {
         "q": "Is our data safe?",
-        "a": "Users only see what their role allows, changes are recorded in an activity log, and two-factor login is available. We set up regular backups and recommend a copy on a second drive or in cloud storage."
+        "a": "Users only see what their role allows, changes are recorded in an activity log, and two-factor login is available in the POS and the ERP. We set up regular backups and recommend a copy on a second drive or in cloud storage."
       },
       {
         "q": "Is the tax output ready to file?",
